@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+.awcache
+test-report.*
+junit.xml
+*.log
+*.orig
+.cache
+.env
+.env.local
+.next
+.swc
+!.vscode
+.tanstack
+.nitro
+.output
